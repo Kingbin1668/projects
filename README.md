@@ -1,2 +1,2 @@
 # projects
-different projects made by the king
+different projects that a car lover makes
